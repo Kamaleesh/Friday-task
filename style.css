@@ -1,0 +1,63 @@
+
+
+:root{
+  --primary: #0d6efd; /* bootstrap blue */
+  --primary-dark: #084bde;
+  --bg: #f8f9fa; /* light gray */
+}
+
+body{
+  background: var(--bg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.site-header{ background: white; }
+.logo{ width:48px; height:48px; object-fit:cover; border-radius:8px; }
+.company-name{ font-weight:700; }
+.company-tag{ font-size:12px; }
+
+.hero{
+  background: linear-gradient(180deg, rgba(13,110,253,0.06), rgba(255,255,255,0));
+  padding: 4rem 0;
+}
+
+.btn-primary{
+  background: var(--primary);
+  border-color: var(--primary);
+  transition: background-color .3s ease, transform .3s ease;
+}
+.btn-primary:hover{
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-outline-primary{
+  transition: background-color .3s ease, transform .3s ease;
+}
+.btn-outline-primary:hover{ transform: translateY(-2px); }
+
+.service-card{
+  transition: transform .3s ease, box-shadow .3s ease;
+  box-shadow: 0 6px 18px rgba(17,24,39,0.06);
+}
+.service-card:hover{
+  transform: scale(1.05);
+  box-shadow: 0 12px 28px rgba(17,24,39,0.12);
+}
+
+.client-logo{ opacity: .9; filter: grayscale(.0); }
+
+footer a{ text-decoration: none; }
+
+/* Responsive tweaks */
+@media (max-width: 767px){
+  .hero{ padding: 2.5rem 0; }
+  .company-tag{ display:none; }
+}
+
+
+/* Employee table small tweaks */
+#employeeTable td, #employeeTable th{ vertical-align: middle; }
+
+
+/* End of style.css */
